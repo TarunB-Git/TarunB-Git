@@ -1,5 +1,5 @@
+<img src="./profile/border-top.svg" width="100%" alt="">
 # Hej, I'm [Tarun](https://tarunb.me) ![Profile Views](https://komarev.com/ghpvc/?username=TarunB-Git&color=blue)
-<img src="./profile/border-bottom.svg" width="100%">
 Computer Science graduate working across machine learning, research, Linux, and software development.
 
 As of Oct 2026, I'm a *Linux Kernel Summer Mentee* with the Linux Foundation and a *research collaborator* on multiple different **AI/Game** related papers. My undergraduate research on personalized federated learning for StarCraft II was presented at **IEEE GEM 2026**.
@@ -73,6 +73,4 @@ If something here looks interesting, feel free to reach out.
     src="./profile/github-snake.svg"
   />
 </picture>
-
-
-<img src="./profile/border-top.svg" width="100%">
+<img src="./profile/border-bottom.svg" width="100%" alt="">
