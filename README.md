@@ -1,63 +1,149 @@
 <img src="./profile/border-top.svg" width="100%" alt="">
-# Hej, I'm [Tarun](https://tarunb.me) ![Profile Views](https://komarev.com/ghpvc/?username=TarunB-Git&color=blue)
-Computer Science graduate working across machine learning, research, Linux, and software development.
 
-As of Oct 2026, I'm a *Linux Kernel Summer Mentee* with the Linux Foundation and a *research collaborator* on multiple different **AI/Game** related papers. My undergraduate research on personalized federated learning for StarCraft II was presented at **IEEE GEM 2026**.
+<table>
+<tr>
+<td rowspan="22" valign="top" width="16">
+  <img src="./profile/border-left.svg" width="12" height="1600" alt="Left border">
+</td></td>
+<td colspan="2">
 
-I usually work in Python, with occasional detours into C, Kotlin, JavaScript and whatever else the project needs. 
+<h1>Hej, I'm <a href="https://tarunb.me">Tarun</a> <img src="https://komarev.com/ghpvc/?username=TarunB-Git&color=blue" alt="Profile Views"></h1>
 
-## I'm currently:
+<p>Computer Science graduate working across machine learning, research, Linux, and software development.</p>
 
-* Learning the Linux kernel development workflow through the Linux Foundation mentorship program
-* Collaborating on a dataset research paper, and a few other papers
-* Cleaning up old projects and turning the useful ones into proper public repositories
-* Building things when an idea seems interesting enough
+<p>As of Oct 2026, I'm a <i>Linux Kernel Summer Mentee</i> with the Linux Foundation and a <i>research collaborator</i> on multiple different <b>AI/Game</b> related papers. My undergraduate research on personalized federated learning for StarCraft II was presented at <b>IEEE GEM 2026</b>.</p>
 
-## Selected work
+<p>I usually work in Python, with occasional detours into C, Kotlin, JavaScript and whatever else the project needs.</p>
 
-| Project | What it is |
-| --- | --- |
-| [FederatedComparison](https://github.com/TarunB-Git/FederatedComparison) | First-author IEEE GEM 2026 research code for centralized and federated StarCraft II action prediction using GRU, LSTM, and Transformer models. |
-| [Notes that learn](https://github.com/TarunB-Git/notes-that-learn) | On-device classification that learns from your labels and classifys your notes in a familiar interface. [The app:](https://notechat.tarunb.me) |
-| [NoveList](https://github.com/TarunB-Git/NoveList) | Semantic novel search, recommendations, rankings, personal libraries, and tier lists. |
-| [Supplier Cockpit](https://github.com/TarunB-Git/Supplier-cockpit) | One-day Industrial AI hackathon prototype connecting supplier risk with financial, geopolitical, dependency, and contract signals. [Take a look!](https://supplier-cockpit.vercel.app) |
-| [CoachAI](https://github.com/TarunB-Git/coachai-backend) | MediaPipe/OpenCV pose comparison with real-time feedback, analytics, and rendered comparisons. |
+<h2>I'm currently:</h2>
 
+<ul>
+<li>Learning the Linux kernel development workflow through the Linux Foundation mentorship program</li>
+<li>Collaborating on a dataset research paper, and a few other papers</li>
+<li>Cleaning up old projects and turning the useful ones into proper public repositories</li>
+<li>Building things when an idea seems interesting enough</li>
+</ul>
 
-## Currently building
+</td>
+<td rowspan="22" valign="top" width="16">
+  <img src="./profile/border-right.svg" width="12" height="1600" alt="Right border">
+</td></td>
+</tr>
 
-| Project | Direction |
-| --- | --- |
-| [Local Expert](https://github.com/TarunB-Git/LocalExpert) | Local document/folder assistant with citations, cross-document links, generated wikis, and spoiler-aware fiction queries. |
-| **SuperCal** | Private local calendar/planner controlled through natural language and voice. |
-| **JobFlow** | Job reranking, resume/cover-letter tailoring, anonymization, and application workflow tools. |
+<tr>
+<td colspan="2"><h2>Selected work</h2></td>
+</tr>
 
-## Lab
+<tr>
+<th>Project</th>
+<th>What it is</th>
+</tr>
 
-<details><summary>Smaller projects, stuff I built to figure something out, and old ideas.</summary> (Oxford comma ftw.)
+<tr>
+<td><a href="https://github.com/TarunB-Git/FederatedComparison">FederatedComparison</a></td>
+<td>First-author IEEE GEM 2026 research code for centralized and federated StarCraft II action prediction using GRU, LSTM, and Transformer models.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/TarunB-Git/notes-that-learn">Notes that learn</a></td>
+<td>On-device classification that learns from your labels and classifies your notes in a familiar interface. <a href="https://notechat.tarunb.me">The app:</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/TarunB-Git/NoveList">NoveList</a></td>
+<td>Semantic novel search, recommendations, rankings, personal libraries, and tier lists.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/TarunB-Git/Supplier-cockpit">Supplier Cockpit</a></td>
+<td>One-day Industrial AI hackathon prototype connecting supplier risk with financial, geopolitical, dependency, and contract signals. <a href="https://supplier-cockpit.vercel.app">Take a look!</a></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/TarunB-Git/coachai-backend">CoachAI</a></td>
+<td>MediaPipe/OpenCV pose comparison with real-time feedback, analytics, and rendered comparisons.</td>
+</tr>
+
+<tr>
+<td colspan="2"><h2>Currently building</h2></td>
+</tr>
+
+<tr>
+<th>Project</th>
+<th>Direction</th>
+</tr>
+
+<tr>
+<td><a href="https://github.com/TarunB-Git/LocalExpert">Local Expert</a></td>
+<td>Local document/folder assistant with citations, cross-document links, generated wikis, and spoiler-aware fiction queries.</td>
+</tr>
+
+<tr>
+<td><b>SuperCal</b></td>
+<td>Private local calendar/planner controlled through natural language and voice.</td>
+</tr>
+
+<tr>
+<td><b>JobFlow</b></td>
+<td>Job reranking, resume/cover-letter tailoring, anonymization, and application workflow tools.</td>
+</tr>
+
+<tr>
+<td colspan="2">
+<h2>Lab</h2>
+<details>
+<summary>Smaller projects, stuff I built to figure something out, and old ideas.</summary>
+(Oxford comma ftw.)
 </details>
+</td>
+</tr>
 
-| Project | What it did/does|
-| --- | --- |
-| [FileDownloader](https://github.com/TarunB-Git/FileDownloader) | Scraping, batch downloads, file renaming, and Tkinter |
-| AWS Lambda Image Pipeline | S3-triggered image processing and CloudWatch scaling |
-| Twitch Analytics Chatbot | Constrained LLM planning, DuckDB, schema validation, and dual-model comparison |
-| [Android experiments](https://github.com/TarunB-Git/AndroidAppJan) | Kotlin, ViewModels, and Android UI development |
-| AlphaRoyale | Early experiments toward an agent that can understand and play Clash Royale |
-| [Miscellaneous](https://github.com/TarunB-Git/Miscellaneous) | Old websites, scripts, coursework, and assorted experiments |
+<tr>
+<th>Project</th>
+<th>What it did/does</th>
+</tr>
 
-<!-- 
- ## Stats
+<tr>
+<td><a href="https://github.com/TarunB-Git/FileDownloader">FileDownloader</a></td>
+<td>Scraping, batch downloads, file renaming, and Tkinter</td>
+</tr>
 
- <p align="center">
-  <img src="./profile/stats.svg" height="180" alt="GitHub stats">
-  <img src="./profile/languages.svg" height="180" alt="Most used languages"> </p>
- -->
-## Elsewhere
+<tr>
+<td>AWS Lambda Image Pipeline</td>
+<td>S3-triggered image processing and CloudWatch scaling</td>
+</tr>
 
-[LinkedIn](https://linkedin.com/in/tarun-boddeda) · [Portfolio](https://tarunb.me)
+<tr>
+<td>Twitch Analytics Chatbot</td>
+<td>Constrained LLM planning, DuckDB, schema validation, and dual-model comparison</td>
+</tr>
 
-If something here looks interesting, feel free to reach out.
+<tr>
+<td><a href="https://github.com/TarunB-Git/AndroidAppJan">Android experiments</a></td>
+<td>Kotlin, ViewModels, and Android UI development</td>
+</tr>
+
+<tr>
+<td>AlphaRoyale</td>
+<td>Early experiments toward an agent that can understand and play Clash Royale</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/TarunB-Git/Miscellaneous">Miscellaneous</a></td>
+<td>Old websites, scripts, coursework, and assorted experiments</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<h2>Elsewhere</h2>
+
+<p>
+<a href="https://linkedin.com/in/tarun-boddeda">LinkedIn</a> ·
+<a href="https://tarunb.me">Portfolio</a>
+</p>
+
+<p>If something here looks interesting, feel free to reach out.</p>
 
 <picture>
   <source
@@ -71,6 +157,21 @@ If something here looks interesting, feel free to reach out.
   <img
     alt="GitHub contribution snake"
     src="./profile/github-snake.svg"
+    width="100%"
   />
 </picture>
+
+</td>
+</tr>
+</table>
+
 <img src="./profile/border-bottom.svg" width="100%" alt="">
+
+<!--
+## Stats
+
+<p align="center">
+  <img src="./profile/stats.svg" height="180" alt="GitHub stats">
+  <img src="./profile/languages.svg" height="180" alt="Most used languages">
+</p>
+-->
