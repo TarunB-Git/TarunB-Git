@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8" height="1600" viewBox="0 0 8 1600" preserveAspectRatio="none">
+<title>Animated blue-purple left border</title>
+<style>@media (prefers-reduced-motion: reduce) { .pulse { display:none; } }</style>
+<path d="M4 1598 V2" fill="none" stroke="#6478ac" stroke-opacity=".32" stroke-width="1"/>
+<g class="pulse" fill="none" stroke-linecap="round">
+  <path d="M4 1598 V2" pathLength="1000" stroke="#648bff" stroke-width="5" stroke-opacity=".12" stroke-dasharray="65 935">
+    <animate attributeName="stroke-dashoffset" from="65" to="-935" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M4 1598 V2" pathLength="1000" stroke="#8b91ff" stroke-width="2.1" stroke-dasharray="65 935">
+    <animate attributeName="stroke-dashoffset" from="65" to="-935" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M4 1598 V2" pathLength="1000" stroke="#c4d6ff" stroke-width="1.2" stroke-dasharray="21 979">
+    <animate attributeName="stroke-dashoffset" from="21" to="-979" dur="8s" repeatCount="indefinite"/>
+  </path>
+</g>
+</svg>
