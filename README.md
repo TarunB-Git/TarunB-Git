@@ -2,9 +2,9 @@
 
 <table>
 <tr>
-<td rowspan="22" valign="top" width="16">
-  <img src="./profile/border-left.svg" width="12" height="1600" alt="Left border">
-</td></td>
+<td rowspan="22" valign="top" width="20">
+  <img src="./profile/border-left.svg" width="16" height="1600" alt="Left border">
+</td>
 <td colspan="2">
 
 <h1>Hej, I'm <a href="https://tarunb.me">Tarun</a> <img src="https://komarev.com/ghpvc/?username=TarunB-Git&color=blue" alt="Profile Views"></h1>
@@ -25,9 +25,12 @@
 </ul>
 
 </td>
-<td rowspan="22" valign="top" width="16">
-  <img src="./profile/border-right.svg" width="12" height="1600" alt="Right border">
-</td></td>
+
+
+
+<td rowspan="22" valign="top" width="20">
+  <img src="./profile/border-right.svg" width="16" height="1600" alt="Right border">
+</td>
 </tr>
 
 <tr>
@@ -175,3 +178,4 @@
   <img src="./profile/languages.svg" height="180" alt="Most used languages">
 </p>
 -->
+
