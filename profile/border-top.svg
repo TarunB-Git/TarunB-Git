@@ -1,16 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="16" viewBox="0 0 900 16" preserveAspectRatio="none">
-  <title>Animated top edge</title>
-  <style>
-    .beam { animation: orbit 8s linear infinite; }
-    @keyframes orbit { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -2000; } }
-    @media (prefers-reduced-motion: reduce) { .beam { animation: none; } }
-  </style>
-  <defs>
-    <linearGradient id="color" x1="0" x2="1" y1="0" y2="0">
-      <stop stop-color="#58a6ff"/><stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-  </defs>
-  <path d="M 3 14 V 8 Q 3 3 8 3 H 892 Q 897 3 897 8 V 14" fill="none" stroke="url(#color)" stroke-opacity=".35" stroke-width="1.2"/>
-  <path class="beam" d="M 3 14 V 8 Q 3 3 8 3 H 892 Q 897 3 897 8 V 14" pathLength="1000" fill="none" stroke="url(#color)" stroke-opacity=".23" stroke-width="5" stroke-linecap="round" stroke-dasharray="70 1930" stroke-dashoffset="0"/>
-  <path class="beam" d="M 3 14 V 8 Q 3 3 8 3 H 892 Q 897 3 897 8 V 14" pathLength="1000" fill="none" stroke="url(#color)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="70 1930" stroke-dashoffset="0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="8" viewBox="0 0 760 8" preserveAspectRatio="none">
+<title>Clockwise animated top edge</title>
+<style>@media (prefers-reduced-motion: reduce) { .pulse { display:none; } }</style>
+<path d="M0 4 H760" stroke="#6576b4" stroke-width="1.5" stroke-opacity=".8" fill="none"/>
+<g class="pulse" fill="none"><path d="M0 4 H760" stroke="#6685ff" stroke-opacity=".22" stroke-width="6" stroke-dasharray="130 4590" stroke-dashoffset="130"><animate attributeName="stroke-dashoffset" from="130" to="-4590" dur="24s" repeatCount="indefinite"/></path><path d="M0 4 H760" stroke="#9186ff" stroke-opacity=".85" stroke-width="3" stroke-dasharray="100 4620" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" from="100" to="-4620" dur="24s" repeatCount="indefinite"/></path><path d="M0 4 H760" stroke="#dbe9ff" stroke-opacity="1" stroke-width="1.6" stroke-dasharray="35 4685" stroke-dashoffset="35"><animate attributeName="stroke-dashoffset" from="35" to="-4685" dur="24s" repeatCount="indefinite"/></path></g>
 </svg>
